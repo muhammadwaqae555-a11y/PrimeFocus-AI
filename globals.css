@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 224 71.4% 4.1%;
+    --card: 0 0% 100%;
+    --card-foreground: 224 71.4% 4.1%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 71.4% 4.1%;
+    --primary: 243 75% 59%;
+    --primary-foreground: 210 20% 98%;
+    --secondary: 220 14.3% 95.9%;
+    --secondary-foreground: 220.9 39.3% 11%;
+    --muted: 220 14.3% 95.9%;
+    --muted-foreground: 220 8.9% 46.1%;
+    --accent: 220 14.3% 95.9%;
+    --accent-foreground: 220.9 39.3% 11%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 20% 98%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 243 75% 59%;
+    --radius: 1rem;
+  }
+
+  .dark {
+    --background: 224 71.4% 4.1%;
+    --foreground: 210 20% 98%;
+    --card: 224 71.4% 4.1%;
+    --card-foreground: 210 20% 98%;
+    --popover: 224 71.4% 4.1%;
+    --popover-foreground: 210 20% 98%;
+    --primary: 243 75% 59%;
+    --primary-foreground: 220.9 39.3% 11%;
+    --secondary: 215 27.9% 16.9%;
+    --secondary-foreground: 210 20% 98%;
+    --muted: 215 27.9% 16.9%;
+    --muted-foreground: 217.9 10.6% 64.9%;
+    --accent: 215 27.9% 16.9%;
+    --accent-foreground: 210 20% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 20% 98%;
+    --border: 215 27.9% 16.9%;
+    --input: 215 27.9% 16.9%;
+    --ring: 243 75% 59%;
+  }
+
+  /* PREMIUM THEMES */
+  .theme-midnight { 
+    --background: 222 39% 7%; --card: 222 39% 10%; --foreground: 0 0% 100%; --primary: 231 77% 55%; --border: 222 39% 15%; --accent: 231 77% 55%; 
+  }
+  .theme-pure-dark { 
+    --background: 0 0% 0%; --card: 0 0% 4%; --foreground: 0 0% 100%; --primary: 0 0% 100%; --primary-foreground: 0 0% 0%; --border: 0 0% 10%;
+  }
+  .theme-neon-blue { 
+    --background: 227 64% 5%; --card: 227 64% 8%; --foreground: 191 100% 70%; --primary: 191 100% 50%; --border: 191 100% 20%;
+  }
+  .theme-cyberpunk { 
+    --background: 250 91% 18%; --card: 250 91% 22%; --foreground: 320 100% 70%; --primary: 320 100% 50%; --border: 320 100% 30%;
+  }
+  .theme-ninja { 
+    --background: 0 0% 0%; --card: 0 0% 5%; --foreground: 0 0% 80%; --primary: 0 100% 50%; --accent: 0 100% 50%; --border: 0 100% 20%;
+  }
+  .theme-mafia { 
+    --background: 0 0% 4%; --card: 0 0% 7%; --foreground: 45 100% 70%; --primary: 45 100% 47%; --border: 45 100% 20%;
+  }
+  .theme-ocean { --background: 210 100% 12%; --card: 210 100% 15%; --primary: 210 100% 50%; --foreground: 210 100% 80%; --border: 210 100% 25%; }
+  .theme-emerald { --background: 165 75% 9%; --card: 165 75% 12%; --primary: 165 75% 50%; --foreground: 165 75% 80%; --border: 165 75% 25%; }
+  .theme-royal { --background: 270 100% 10%; --card: 270 100% 13%; --primary: 270 100% 50%; --foreground: 270 100% 80%; --border: 270 100% 25%; }
+  .theme-sunset { --background: 15 100% 8%; --card: 15 100% 11%; --primary: 15 100% 50%; --foreground: 15 100% 80%; --border: 15 100% 25%; }
+  .theme-forest { --background: 135 100% 7%; --card: 135 100% 10%; --primary: 135 100% 40%; --foreground: 135 100% 80%; --border: 135 100% 20%; }
+  .theme-rose { --background: 345 100% 10%; --card: 345 100% 13%; --primary: 345 100% 50%; --foreground: 345 100% 80%; --border: 345 100% 25%; }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body {
+    @apply bg-background text-foreground transition-colors duration-300 font-body;
+  }
+}
+
+.premium-gradient {
+  background: linear-gradient(135deg, hsl(var(--primary)) 0%, #7C3AED 100%);
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-purple-600;
+}
+
+.card-glow {
+  @apply shadow-[0_0_20px_rgba(0,0,0,0.1)] hover:shadow-[0_0_30px_rgba(var(--primary),0.15)];
+}
